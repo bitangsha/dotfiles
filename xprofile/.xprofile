@@ -1,0 +1,5 @@
+export XDG_CURRENT_DESKTOP=i3
+export GTK_THEME="Gruvbox-Dark"
+export GTK2_RC_FILES="$HOME/.gtkrc-2.0"
+export QT_QPA_PLATFORMTHEME=gtk2
+
