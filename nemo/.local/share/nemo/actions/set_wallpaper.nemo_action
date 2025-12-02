@@ -1,8 +1,0 @@
-[Nemo Action]
-Name=Set as Wallpaper
-Comment=Set this image as your wallpaper using feh
-Exec=feh --bg-scale "%F"
-Icon=preferences-desktop-wallpaper
-Selection=any
-Extensions=png;jpg;jpeg;bmp;gif;webp
-Quote=double
